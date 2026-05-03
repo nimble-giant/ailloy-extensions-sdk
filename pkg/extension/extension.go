@@ -47,12 +47,12 @@ func HandleVersionFlags(info Info) {
 // writeInfo prints the extension's metadata in a stable, line-oriented
 // format the host can grep for if it needs to (and humans can read).
 func writeInfo(w io.Writer, info Info) {
-	fmt.Fprintf(w, "name: %s\n", info.Name)
-	fmt.Fprintf(w, "version: %s\n", info.Version)
+	_, _ = fmt.Fprintf(w, "name: %s\n", info.Name)
+	_, _ = fmt.Fprintf(w, "version: %s\n", info.Version)
 	if info.AilloyDocsVersion != "" {
-		fmt.Fprintf(w, "ailloy_docs_version: %s\n", info.AilloyDocsVersion)
+		_, _ = fmt.Fprintf(w, "ailloy_docs_version: %s\n", info.AilloyDocsVersion)
 	}
-	fmt.Fprintf(w, "protocol: %d\n", protocol.Version)
+	_, _ = fmt.Fprintf(w, "protocol: %d\n", protocol.Version)
 }
 
 // HostEnv reports the protocol environment the host set when it
