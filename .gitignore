@@ -1,0 +1,16 @@
+# Build artifacts
+/bin/
+/dist/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Test outputs
+*.test
+*.out
+coverage.txt
+
+# OS
+.DS_Store
